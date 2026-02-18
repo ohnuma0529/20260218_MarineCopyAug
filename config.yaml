@@ -1,0 +1,31 @@
+# ======================================
+# 2段階合成データ拡張 設定ファイル
+# ======================================
+
+# --- 入出力パス ---
+paths:
+  backgrounds_dir: "back"                    # 背景画像ディレクトリ
+  basket_template: "double_sync/basket.png"  # カゴテンプレート画像
+  fish_images_dir: "onlyfish_crops"          # 魚画像ディレクトリ（種ごとのサブフォルダ）
+  output_dir: "output"                       # 出力先ディレクトリ
+
+# --- 生成全般 ---
+generation:
+  num_images: 200    # 生成する画像の枚数
+  seed: 0            # 乱数シード（再現性のため）
+
+# --- カゴ配置設定 ---
+basket:
+  min_count: 1       # 1画像あたりの最小カゴ数
+  max_count: 5       # 1画像あたりの最大カゴ数
+  scale_min: 1.0     # カゴのスケール下限
+  scale_max: 2.0     # カゴのスケール上限
+  max_overlap_iou: 0.05  # カゴ間の最大許容 IoU
+
+# --- 魚配置設定 ---
+fish:
+  min_per_basket: 5        # カゴあたりの最小魚数
+  max_per_basket: 10       # カゴあたりの最大魚数
+  max_overlap_iou: 0.3     # 魚間の最大許容 IoU
+  min_center_dist_factor: 0.12  # 魚中心間の最小距離（カゴ短辺に対する割合）
+  rotation_range: [-30, 30]     # 回転角度の範囲（度）

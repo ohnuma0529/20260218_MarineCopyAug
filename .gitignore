@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 仮想環境
+.venv/
+venv/
+env/
+
+# データ・モデル（大容量ファイル）
+*.pt
+*.pth
+*.onnx
+
+# 入力データ
+onlyfish/
+onlyfish_crops/
+nofish/
+back/
+double_sync/
+failed_fish/
+failedfish_crops/
+
+# 出力
+output/
+test_output/
+synthetic_out/
+two_stage_out/
+two_stage_batch_out/
+two_stage_batch_out500/
+two_stage_final.png
+
+# ログ
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 旧スクリプト
+scripts/
